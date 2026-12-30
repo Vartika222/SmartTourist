@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# secrets and Foundry deploy cache (contains RPC URLs)
+.env
+cache/
